@@ -13,3 +13,5 @@ next-env.d.ts
 
 # media-optimizer backups of pre-conversion originals
 *.original
+# Cloudflare Wrangler local state
+.wrangler/
