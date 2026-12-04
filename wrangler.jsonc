@@ -1,0 +1,18 @@
+// Cloudflare Workers config for albaghdadybakery.com.
+// The site is a static Next.js export: `npm run build` writes out/, then `npx wrangler deploy` uploads it.
+// Cloudflare Workers Builds deploys the main branch. The name must match the Worker in the TableTurnerr account.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "al-baghdady-website",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "albaghdadybakery.com", "custom_domain": true },
+    { "pattern": "www.albaghdadybakery.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./out",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
