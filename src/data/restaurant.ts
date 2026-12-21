@@ -26,7 +26,7 @@ export const RESTAURANT = {
   phone: process.env.NEXT_PUBLIC_PHONE ?? "(469) 547-2042",
   phoneRaw: process.env.NEXT_PUBLIC_PHONE_RAW ?? "+14695472042",
   email: process.env.NEXT_PUBLIC_EMAIL ?? "albaghdady.bakery@gmail.com",
-  url: "https://al-baghdady.com",
+  url: "https://albaghdadybakery.com",
 
   priceRange: "$$",
   cuisine: ["Iraqi", "Middle Eastern", "Halal", "Arabic", "Bakery"],

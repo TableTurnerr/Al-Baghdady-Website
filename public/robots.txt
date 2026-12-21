@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://al-baghdady.com/sitemap.xml
+Sitemap: https://albaghdadybakery.com/sitemap.xml
