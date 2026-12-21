@@ -4,7 +4,7 @@
 import fs from "fs";
 
 const FEED = "public/feeds/merchant-feed.tsv";
-const BASE = "https://al-baghdady.com";
+const BASE = "https://albaghdadybakery.com";
 
 const IMAGE_BY_ID = {
   // Breakfast
