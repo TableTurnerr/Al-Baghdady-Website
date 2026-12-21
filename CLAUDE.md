@@ -85,4 +85,4 @@ Real photos live under `/public/Images/` (including `/public/Images/gallery/`). 
 
 ### Brand consolidation context
 
-The SEO report flagged 3 active domains, 4 brand-name variants, 3 phone numbers and one email typo for the client. This site is the canonical replacement: one domain (`al-baghdady.com`), one brand (`Al-Baghdady Restaurant & Bakery`), one phone, one correct email. The `Organization` schema in `/src/data/schema.ts` lists the legacy variants in `alternateName` so search engines can consolidate authority. Don't introduce new brand-name variations.
+The SEO report flagged 3 active domains, 4 brand-name variants, 3 phone numbers and one email typo for the client. This site is the canonical replacement: one domain (`albaghdadybakery.com`; the legacy `al-baghdady.com` is not ours: since 2026-08 it redirects to a spam site, so never link or canonicalize to it), one brand (`Al-Baghdady Restaurant & Bakery`), one phone, one correct email. The `Organization` schema in `/src/data/schema.ts` lists the legacy variants in `alternateName` so search engines can consolidate authority. Don't introduce new brand-name variations.

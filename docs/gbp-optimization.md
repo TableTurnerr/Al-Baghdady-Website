@@ -3,7 +3,7 @@
 **Owner:** Aleee (per Hisham's allocation 2026-05-13)
 **Status:** GBP currently incomplete — primary category is "Cafe", description is decent, opening date wrong, almost no photos, only one menu item populated.
 
-This document is a punch list of the changes that move the needle most, in priority order. The website (al-baghdady.com) has been aligned to whatever GBP says — if you change GBP, ping me and I'll re-align the site schema.
+This document is a punch list of the changes that move the needle most, in priority order. The website (albaghdadybakery.com) has been aligned to whatever GBP says — if you change GBP, ping me and I'll re-align the site schema.
 
 ---
 
